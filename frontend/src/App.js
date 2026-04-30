@@ -31,7 +31,7 @@ function App() {
             <NavLink to="/login">Login</NavLink>
           </div>
 
-          {/* User + Logout */}
+          /* User + Logout */
           {user ? (
             <>
               <span>Hi, {user}</span>
