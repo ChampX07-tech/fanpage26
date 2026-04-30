@@ -111,7 +111,7 @@ io.on("connection", async (socket) => {
   console.log("User connected");
 
   try {
-    // ✅ sorted messages
+    
     const oldMessages = await Message.find().sort({ _id: 1 });
     socket.emit("loadMessages", oldMessages);
   } catch (err) {
