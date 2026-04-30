@@ -10,7 +10,7 @@ function Chat() {
   const user = localStorage.getItem("user") || "Guest";
   const bottomRef = useRef();
 
-  // Load old messages from backend
+  
   useEffect(() => {
     socket.on("loadMessages", (msgs) => {
       setMessages(msgs);
@@ -25,7 +25,7 @@ function Chat() {
     };
   }, []);
 
-  // Auto scroll
+  
   useEffect(() => {
     bottomRef.current?.scrollIntoView({ behavior: "smooth" });
   }, [messages]);
